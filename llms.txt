@@ -1,0 +1,11 @@
+# Siniestros
+
+> El momento de la verdad de una aseguradora, de punta a punta: el aviso, la apertura y la cobertura, el ajuste y el peritaje, las reservas, los pagos, los talleres y las clínicas, el recobro, el fraude, la automatización con imágenes y reglas, y los indicadores que dicen si el área funciona.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/siniestros/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/siniestros/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/siniestros/temario.md)
